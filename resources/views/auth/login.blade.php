@@ -8,6 +8,11 @@
     <title>Document</title>
 </head>
 <body>
-
+ <input type="text"  placeholder="Enter E-mail" name="uname" required>
+      <input type="password"   placeholder="Enter Password" name="pws" required>
+           <button type="submit">Login</button>
+                  <label>
+               <input type="checkbox" checked="checked" name="remember"> remember me</label>
+             <span class="psw"> <a href="#">Forgot password?</a></span>
 </body>
 </html>
