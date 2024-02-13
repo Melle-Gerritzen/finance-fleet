@@ -10,7 +10,7 @@
 </head>
 <body>
 
-<div class="center">
+<div class="register">
 <form action="/member" method='post'>
     @csrf
     <label for="name"> Name </label> <br>
