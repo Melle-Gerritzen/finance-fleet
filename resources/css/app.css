@@ -8,5 +8,22 @@
     margin: 0;
 }
 
+form {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #7dcea0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: -moz-deck;
+    margin-bottom: 1px;
+}
+
+body{
+    background-color: #7a9e7e;
+}
 
 

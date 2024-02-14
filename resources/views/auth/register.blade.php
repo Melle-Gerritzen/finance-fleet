@@ -11,7 +11,7 @@
 <body>
 
 <div class="register">
-<form action="/member" method='post'>
+<form action="/user" method='post'>
     @csrf
     <label for="name"> Name </label> <br>
     <input type="text" name="name" id="name"> <br>

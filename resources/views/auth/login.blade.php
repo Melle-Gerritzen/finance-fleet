@@ -8,11 +8,19 @@
     <title>Document</title>
 </head>
 <body>
- <input type="text"  placeholder="Enter E-mail" name="uname" required>
-      <input type="password"   placeholder="Enter Password" name="pws" required>
-           <button type="submit">Login</button>
-                  <label>
-               <input type="checkbox" checked="checked" name="remember"> remember me</label>
-             <span class="psw"> <a href="#">Forgot password?</a></span>
+<div class="register">
+    <form action="/user" method='post'>
+        @csrf
+        <label for="e-mail">E-mail </label> <br>
+        <input type="text" name="e-mail" id="e-mail"> <br>
+        <label for="password">Password </label> <br>
+        <input type="password" name="password" id="password"> <br>
+        <label for="record_active">Remember me </label> <br>
+        <input type="checkbox" name="record_active" id="record_active" value="1">
+
+        <input type="submit" value="Login">
+
+    </form>
+</div>
 </body>
 </html>
