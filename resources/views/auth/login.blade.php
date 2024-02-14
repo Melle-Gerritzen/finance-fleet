@@ -8,7 +8,7 @@
     <title>Document</title>
 </head>
 <body>
-<div class="register">
+<div class="login">
     <form action="/user" method='post'>
         @csrf
         <label for="e-mail">E-mail </label> <br>
