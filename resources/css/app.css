@@ -26,4 +26,10 @@ body{
     background-color: #7a9e7e;
 }
 
-
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
