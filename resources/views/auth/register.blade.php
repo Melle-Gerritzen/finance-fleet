@@ -11,8 +11,10 @@
 <body>
 
 <div class="register">
-<form action="/user" method='post'>
+
+<form action="/users" method='post'>
     @csrf
+    <h1>Register</h1>
     <label for="name"> Name </label> <br>
     <input type="text" name="name" id="name"> <br>
     <label for="e-mail">E-mail </label> <br>

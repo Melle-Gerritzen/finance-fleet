@@ -12,6 +12,7 @@
 <div class="login">
     <form action="/user" method='post'>
         @csrf
+        <h1>Login</h1>
         <label for="e-mail">E-mail </label> <br>
         <input type="text" name="e-mail" id="e-mail"> <br>
         <label for="password">Password </label> <br>
