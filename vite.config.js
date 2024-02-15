@@ -55,3 +55,4 @@ export default defineConfig(({command, mode, ssrBuild}) => {
     return config;
 
 });
+
