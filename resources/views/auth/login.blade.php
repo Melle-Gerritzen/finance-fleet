@@ -19,7 +19,6 @@
         <input type="password" name="password" id="password"> <br>
         <label for="record_active">Remember me </label> <br>
         <input type="checkbox" name="record_active" id="record_active" value="1">
-
         <input type="submit" value="Login">
 
     </form>
