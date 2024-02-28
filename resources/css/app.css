@@ -57,14 +57,3 @@ nav a {
     padding: 14px 16px;
     text-decoration: none;
 }
-
-/* Stijl voor de actieve link */
-nav a:hover {
-    background-color: #ddd;
-    color: black;
-}
-
-/* Voeg wat ruimte onder de navigatiebalk toe, zodat de inhoud niet direct onder de balk begint */
-body {
-    margin-top: 50px;
-}
