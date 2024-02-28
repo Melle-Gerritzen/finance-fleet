@@ -32,27 +32,28 @@ nav {
     background-color: #333;
     overflow: hidden;
     position: fixed;
-    top: 0;
-    width: 100%;
+    top: 0%;
+    width: 100vw;
 }
 
 
 nav ul {
     list-style-type: none;
-    margin: 0;
+    margin: 10px;
     padding: 0;
     overflow: hidden;
 }
 
 nav li {
     float: left;
+    margin-left: 50vw;
 }
 
 nav a {
     display: block;
     color: white;
     text-align: center;
-    padding: 14px 16px;
+    padding: 16px 16px;
     text-decoration: none;
 }
 
@@ -64,5 +65,5 @@ nav a:hover {
 
 
 body {
-    margin-top: 50px;
+    margin-top: 100px;
 }
