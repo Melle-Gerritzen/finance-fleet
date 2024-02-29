@@ -17,9 +17,6 @@
             <input type="password" name="password" id="password"> <br>
             <label for="repeat password">Repeat password </label> <br>
             <input type="password" name="repeat password" id="repeat password"> <br>
-            <label for="record_active">Remember me </label> <br>
-            <input type="checkbox" name="record_active" id="record_active" value="1">
-
             <input type="submit" value="Register">
 
         </form>
