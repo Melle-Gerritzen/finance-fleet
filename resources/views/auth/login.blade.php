@@ -17,9 +17,7 @@
         <div class="button">
         <input type="submit" value="Login">
         </div>
-        <div class="button">
-        <input  type="button"  value="Register" onclick="window.location.href='/auth/register'">
-        </div>
+        <a href="register">Don't have a account yet?</a>
     </form>
 </div>
 @endsection
