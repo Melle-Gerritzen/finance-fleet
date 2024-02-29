@@ -24,3 +24,6 @@ Route::get('/auth/register', function () {
 Route::get('/auth/login', function () {
     return view('/auth/login');
 });
+Route::get('/views/about', function () {
+    return view('/views/about');
+});
