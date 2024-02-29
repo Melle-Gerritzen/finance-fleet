@@ -9,12 +9,12 @@
     @vite(['resources/css/app.css'])
 </head>
 <body>
-
+@csrf
 <nav>
     <ul>
         <li><a href="about">About</a></li>
-        <li><a href="signin">Sign in</a></li>
-        <li><a href="login">Log in</a></li>
+        <li><a href="/auth/register">Sign in</a></li>
+        <li><a href="/auth/login">Log in</a></li>
     </ul>
 </nav>
 @yield("content")
