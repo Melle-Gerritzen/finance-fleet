@@ -1,8 +1,8 @@
 @extends("layout/main")
 
-@section("title", "finance")
+@section("title", "about")
 
 @section("content")
 
-    dd
+<p class="text">This project was made by Melle Gerritzen, Boris Mulder and Ivar Koek.</p>
 @endsection
