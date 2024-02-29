@@ -11,6 +11,7 @@
 <body>
 @csrf
 <nav>
+    <img id="logo" src="/image/logo.png"/>
     <ul>
         <li><a href="/about">About</a></li>
         <li><a href="/auth/register">Sign in</a></li>

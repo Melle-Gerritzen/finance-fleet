@@ -44,6 +44,7 @@ nav ul {
     margin: 0;
     padding: 0;
     overflow: hidden;
+    img id="logo" src="/image/logo.png"/>
 }
 
 nav li {
@@ -57,3 +58,4 @@ nav a {
     padding: 20px 16px;
     text-decoration: none;
 }
+
