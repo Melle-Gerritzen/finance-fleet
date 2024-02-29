@@ -1,6 +1,6 @@
-@extends("home")
+@extends("layout/main")
 
-@section("title", "index")
+@section("title", "finance")
 
 @section("content")
 
