@@ -4,5 +4,5 @@
 
 @section("content")
 
-<p class="text">This project was made by Melle Gerritzen, Boris Mulder and Ivar Koek</p>
+<p class="text">This project was made by Melle Gerritzen, Boris Mulder and Ivar Koek.</p>
 @endsection
