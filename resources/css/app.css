@@ -62,7 +62,7 @@ nav a {
     margin-top: 14px;
     margin-bottom: 10px;
     border-radius: 5%;
-
+    float: left;
 }
 
 .text{

@@ -27,3 +27,7 @@ Route::get('/auth/login', function () {
 Route::get('/about', function () {
     return view('/about');
 });
+
+Route::get('/logo', function () {
+    return view('/home');
+});
