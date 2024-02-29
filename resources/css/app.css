@@ -64,12 +64,6 @@ nav a:hover {
     color: black;
 }
 
-.logo img {
-    width: 50px; /* Pas de breedte aan zoals nodig */
-    height: auto;
-    image: url("../../public/images/logo.png");
-}
-
 /* Voeg wat ruimte onder de navigatiebalk toe, zodat de inhoud niet direct onder de balk begint */
 body {
     margin-top: 50px;
