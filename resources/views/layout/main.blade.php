@@ -14,8 +14,8 @@
     <ul>
         <img id="logo" src="/images/logo.png"/>
         <li><a href="/about">About</a></li>
-        <li><a href="/auth/register">Sign in</a></li>
-        <li><a href="/auth/login">Log in</a></li>
+        <li><a href="/register">Sign in</a></li>
+        <li><a href="/login">Log in</a></li>
     </ul>
 </nav>
 @yield("content")
