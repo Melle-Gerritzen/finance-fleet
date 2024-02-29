@@ -9,7 +9,6 @@
     @vite(['resources/css/app.css'])
 </head>
 <body>
-
 <nav>
     <ul>
         <li><a href="#about">About</a></li>
@@ -17,7 +16,6 @@
         <li><a href="#login">Log in</a></li>
     </ul>
 </nav>
-
 @yield("content")
 </body>
 </html>
