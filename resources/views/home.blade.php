@@ -11,12 +11,10 @@
 <body>
 
 <nav>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">Over ons</a></li>
-        <li><a href="#services">Diensten</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+    <div class="logo">
+        <img src="        (../../public/images/logo.png)" alt="Logo">
+        " alt="Logo">
+    </div>
 </nav>
 
 @yield("content")
