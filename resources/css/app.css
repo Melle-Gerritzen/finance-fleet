@@ -69,7 +69,8 @@ nav a {
     margin-left: 10px;
     margin-top: 14px;
     margin-bottom: 10px;
-
+    border-radius: 5%;
+}
 
 .text{
     display: flex;
