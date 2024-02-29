@@ -12,7 +12,7 @@
 @csrf
 <nav>
     <ul>
-        <img id="logo" src="/images/logo.png"/>
+        <img id="logo"  src="/images/logo.png"/>
         <li><a href="/about">About</a></li>
         <li><a href="/register">Sign in</a></li>
         <li><a href="/login">Log in</a></li>
