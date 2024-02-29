@@ -9,7 +9,7 @@
     @vite(['resources/css/app.css'])
 </head>
 <body>
-
+@csrf
 <nav>
     <ul>
         <li><a href="about">About</a></li>
