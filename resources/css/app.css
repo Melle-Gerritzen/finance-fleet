@@ -29,31 +29,23 @@ body{
     height: 100vh;
     margin: 0;
 }
-
 nav {
-    background-color: #333;
+    background-color: darkslategrey;
     overflow: hidden;
     position: fixed;
     top: 0;
     width: 100%;
 }
-
-
-
-
-/* Stijl voor de navigatie-items */
 nav ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
     overflow: hidden;
-
+    color: aquamarine;
 }
-
 nav li {
     float: right;
 }
-
 nav a {
     display: block;
     color: white;
@@ -62,7 +54,6 @@ nav a {
     text-decoration: none;
     margin-top: 20px;
 }
-
 #logo {
     height: 75px;
     width: 75px;
@@ -71,7 +62,6 @@ nav a {
     margin-bottom: 10px;
     border-radius: 5%;
 }
-
 .text{
     display: flex;
     justify-content: center;
