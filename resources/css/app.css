@@ -1,4 +1,4 @@
-.register {
+3.register {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -45,13 +45,13 @@ nav ul {
 }
 
 nav li {
-    float: left;
+    float: right;
 }
 
 nav a {
     display: block;
     color: white;
-    justify-content: end;
     padding: 20px 16px;
     text-decoration: none;
+    text-align: end;
 }
