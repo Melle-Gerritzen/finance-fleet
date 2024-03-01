@@ -11,9 +11,9 @@
     <div>
         <body>
                 <div class="row">
-                    <a href="link1" class="clickable-square">Melle Gerritzen</a>
-                    <a href="link2" class="clickable-square">Boris Mulder</a>
-                    <a href="link3" class="clickable-square">Ivar Koek</a>
+                    <a href="https://melle-gerritzen.newdeveloper.nl/" class="clickable-square">Melle Gerritzen</a>
+                    <a href="https://boris-mulder.newdeveloper.nl/" class="clickable-square">Boris Mulder</a>
+                    <a href="https://ivar-koek.newdeveloper.nl/" class="clickable-square">Ivar Koek</a>
                 </div>
         </body>
     </div>
