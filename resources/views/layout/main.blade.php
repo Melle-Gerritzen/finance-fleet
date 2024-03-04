@@ -13,7 +13,7 @@
 <nav>
     <ul>
         <li><a href="/about">About</a></li>
-        <li><a href="/register">Sign in</a></li>
+        <li><a href="/register">Sign up</a></li>
         <li><a href="/login">Log in</a></li>
     </ul>
 </nav>
