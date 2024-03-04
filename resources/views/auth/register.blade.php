@@ -17,7 +17,7 @@
             <input type="password" name="password" id="password"> <br>
             <label for="repeat password">Repeat password </label> <br>
             <input type="password" name="repeat password" id="repeat password"> <br>
-            <input type="submit" value="Register">
+            <input type="submit" value="Register" >
 
         </form>
     </div>
