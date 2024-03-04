@@ -54,21 +54,16 @@ nav a {
     display: block;
     color: white;
     justify-content: end;
-    padding: 20px 16px;
+    padding: 13px 16px;
     text-decoration: none;
-    margin-top: 20px;
+
 }
 
 #logo {
     height: 75px;
     width: 75px;
     margin-left: 10px;
-    margin-top: 9px;
-    margin-bottom: 10px;
-    border-radius: 5%;
     float: left;
-    z-index: 2;
-    position: fixed;
     border: 2px solid black;
 }
 
@@ -80,8 +75,6 @@ nav a {
     text-align: center;
     margin-bottom: 10vh;
 }
-
-
 
 .sectionblock {
     display: flex;

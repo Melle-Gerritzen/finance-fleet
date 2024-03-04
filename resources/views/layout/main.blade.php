@@ -11,13 +11,14 @@
 <body>
 
 <header>
-    <a href="/"><img id="logo" src="/images/logo.png"> </a>
     <nav>
         <ul>
+            <a href="/"><img id="logo" src="/images/logo.png"> </a>
             <li><a href="/about">About</a></li>
             <li><a href="/register">Sign in</a></li>
             <li><a href="/login">Log in</a></li>
         </ul>
+
     </nav>
 </header>
 
