@@ -5,7 +5,7 @@
 @section("content")
 
     <div class="login">
-    <form action="/user" method='post'>
+    <form action="/login" method='post'>
         @csrf
         <h1>Login</h1>
         <label for="e-mail">E-mail </label> <br>
