@@ -6,7 +6,7 @@
 
     <div class="register">
 
-        <form action="/users" method='post'>
+        <form action="/user" method='post'>
             @csrf
             <h1>Register</h1>
             <label for="name"> Name </label> <br>
