@@ -26,5 +26,5 @@ Route::get('/dashboard', function () {
 });
 
 Route::get('/submit', function () {
-    return view('/finance');
+    return view('/dashboard');
 });
