@@ -14,13 +14,13 @@
     <nav>
         <ul>
             <a href="/"><img id="logo" src="/images/logo.png"> </a>
-            <li><a href="/about">About</a></li>
-            <li><a href="/register">Sign in</a></li>
-            <li><a href="/login">Log in</a></li>
+            <li><a href="/about" class="clickable-square-small">About</a></li>
+            <li><a href="/register" class="clickable-square-small">Sign in</a></li>
+            <li><a href="/login" class="clickable-square-small">Log in</a></li>
         </ul>
-
     </nav>
 </header>
+
 
 <div class="content">
     @if($errors->any())
