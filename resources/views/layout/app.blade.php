@@ -12,6 +12,7 @@
 @csrf
 <!-- Side navigation -->
 <div class="sidenav">
+    <a href="/dashboard"><img id="dashlogo" src="/images/logo.png"> </a>
     <a href="/dashboard">dashboard</a>
     <a href="/bankaccount">bank account</a>
     <a href=/transactions>transactions</a>
