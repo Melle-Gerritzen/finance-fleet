@@ -169,3 +169,10 @@ nav a {
     float: left;
     border: 2px solid black;
 }
+
+#pelikaan {
+    height: 50vh;
+    width: 25vh;
+    margin-left: 50vh;
+
+}
