@@ -12,11 +12,11 @@
 @csrf
 <!-- Side navigation -->
 <div class="sidenav">
-    <a href="#">dashboard</a>
-    <a href="#">bank account</a>
-    <a href="#">transactions</a>
-    <a href="#">savings</a>
-    <a href="#">profile</a>
+    <a href="/dashboard">dashboard</a>
+    <a href="/bankaccount">bank account</a>
+    <a href=/transactions>transactions</a>
+    <a href="/savings">savings</a>
+    <a href="/profile">profile</a>
 </div>
 
 </body>
