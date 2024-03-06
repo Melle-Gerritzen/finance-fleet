@@ -1,9 +1,9 @@
 @extends("layout.app")
 
-@section("title", "finance")
+@section("title", "dashboard")
 
 @section("content")
 
-    dd
+
 
 @endsection
