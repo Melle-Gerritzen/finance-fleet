@@ -10,7 +10,14 @@
 </head>
 <body>
 @csrf
-
+<!-- Side navigation -->
+<div class="sidenav">
+    <a href="#">dashboard</a>
+    <a href="#">bank account</a>
+    <a href="#">transactions</a>
+    <a href="#">savings</a>
+    <a href="#">profile</a>
+</div>
 
 </body>
 </html>
