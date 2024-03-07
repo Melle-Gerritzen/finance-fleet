@@ -121,7 +121,7 @@ nav a {
 
 .clickable-square-small:hover {
     border-radius: 10vh;
-    border: 2px solid black;
+    background-color: darkslategrey;
 }
 
 
@@ -129,6 +129,15 @@ nav a {
 .clickable-square-small {
     border-radius: 10vh;
     border: 2px solid black;
+    justify-content: space-between;
+    background-color: darkslategrey;
+    justify-content: space-between;
+    margin-right: 2vh;
+}
+
+.clickable-square-small-about {
+    margin-right: 3vh;
+
 }
 
 .sidenav {
@@ -187,7 +196,6 @@ nav a {
 
 }
 
-
 #head-navbar {
     width: 4vh;
 }
@@ -195,3 +203,5 @@ nav a {
 #icon   {
     width: 5vh;
 }
+
+

@@ -14,9 +14,9 @@
     <nav>
         <ul>
             <a href="/"><img id="logo" src="/images/logo.png"> </a>
-            <li><a href="/about" class="clickable-square-small">About</a></li>
             <li><a href="/register" class="clickable-square-small">Sign in</a></li>
             <li><a href="/login" class="clickable-square-small">Log in</a></li>
+            <li><a href="/about" class="clickable-square-small-about">About</a></li>
         </ul>
     </nav>
 </header>
