@@ -5,6 +5,7 @@
 @section("content")
 
 
+
     <div class="textplacement">
         <p class="text">This project was made by Melle Gerritzen, Boris Mulder and Ivar Koek.</p>
     </div>
@@ -17,7 +18,6 @@
                 </div>
         </body>
     </div>
-
 
 
 
