@@ -10,7 +10,7 @@
 </head>
 <body>
 @csrf
-<!-- Side navigation -->
+
 <div class="sidenav">
     <a href="/dashboard"><img id="dashlogo" src="/images/logo.png"> </a>
     <a href="/dashboard">dashboard</a>
