@@ -29,8 +29,8 @@ Route::get('/dashboard', function () {
 Route::get('/submit', function () {
     return view('/dashboard');
 });
-Route::get('/bankAccount', function () {
-    return view('/bankAccount');
+Route::get('/bankaccount', function () {
+    return view('/bankaccount');
 });
 Route::get('/profile', function () {
     return view('/profile');
