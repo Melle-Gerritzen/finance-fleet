@@ -6,6 +6,14 @@
 
 
 
+
+    <div>
+        <p class="title-about">About.
+        <p class="text-about">About.
+
+    </div>
+
+
     <div class="textplacement">
         <p class="text">This project was made by Melle Gerritzen, Boris Mulder and Ivar Koek.</p>
     </div>

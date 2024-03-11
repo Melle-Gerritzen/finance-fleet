@@ -12,7 +12,7 @@
 @csrf
 
 <div class="sidenav">
-    <a href="/dashboard"><img id="dashlogo" src="/images/logo.png"> </a>
+    <a href="/"><img id="dashlogo" src="/images/logo.png"> </a>
     <a href="/dashboard"><? xml version = "1.0" ?>
         <svg id="icon" viewBox="0 0 22.6 22.74" xmlns="http://www.w3.org/2000/svg"><title/>
             <g data-name="Camada 2" id="Camada_2">
