@@ -29,3 +29,15 @@ Route::get('/dashboard', function () {
 Route::get('/submit', function () {
     return view('/dashboard');
 });
+Route::get('/bankAccount', function () {
+    return view('/bankAccount');
+});
+Route::get('/profile', function () {
+    return view('/profile');
+});
+Route::get('/savings', function () {
+    return view('/savings');
+});
+Route::get('/transactions', function () {
+    return view('/transactions');
+});
