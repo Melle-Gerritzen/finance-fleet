@@ -22,7 +22,7 @@ Route::get('/submit', function () {
     return view('/dashboard');
 });
 
-Route::get('/bankaccount', function () {
+Route::get('/dashboard/bankaccount', function () {
     return view('/bankaccount');
 });
 
@@ -37,3 +37,4 @@ Route::get('/savings', function () {
 Route::get('/transactions', function () {
     return view('/transactions');
 });
+

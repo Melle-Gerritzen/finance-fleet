@@ -25,7 +25,7 @@
 
 <div></div>
     <a href="/dashboard"><? xml version = "1.0" ?>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/icondashboard.png" alt="bank account icon"> Dashboard</a>
+    <a href="/dashboard/bankaccount"><img class="navicons" src="/images/icondashboard.png" alt="bank account icon"> Dashboard</a>
     <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconbankaccount.png" alt="bank account icon"> Bank Account</a>
     <a href="/dashboard/bank_account"><img class="navicons" src="/images/icontransactions.png" alt="bank account icon"> Transactions</a>
     <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
