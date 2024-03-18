@@ -13,7 +13,10 @@ class SavingController extends Controller
      */
     public function index()
     {
-        //
+        return view('savings/index')->with([
+            'savings' => saving::all(),
+        ]);
+
     }
 
     /**
@@ -21,7 +24,9 @@ class SavingController extends Controller
      */
     public function create()
     {
-        //
+        return view('savings/create')->with([
+            'savings' => saving::all(),
+        ]);
     }
 
     /**
@@ -29,7 +34,8 @@ class SavingController extends Controller
      */
     public function store(StoreSavingRequest $request)
     {
-        //
+        $saving = new saving();
+        $saving->name_id = $request->input('name');
     }
 
     /**
