@@ -4,12 +4,17 @@
 
 @section("content")
 
-    <div class="register">
+    <div class="errorauth">
         @if(isset($errors))
             @foreach ($errors->all() as $error)
                 <div>{{ $error }}</div>
             @endforeach
         @endif
+    </div>
+
+
+    <div class="register">
+
         <form action="/register" method='post'>
             @csrf
             <h1>Register</h1>

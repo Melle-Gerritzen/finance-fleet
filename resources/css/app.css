@@ -2,9 +2,25 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    margin: 0;
+    height: 70vh;
+
 }
+
+.errorauth {
+    display: flex;
+    width: 100%;
+    max-width: 500px;
+    height: 30px;
+    padding: 20px;
+    background-color: #7dcea0;
+    border-radius: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid black;
+    margin-left: 500px;
+
+}
+
 form {
     width: 100%;
     max-width: 400px;
@@ -295,4 +311,5 @@ nav a {
     height: 100vh;
     margin: 0;
 }
+
 
