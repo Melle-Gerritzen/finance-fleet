@@ -13,11 +13,18 @@ form {
     border-radius: 50px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     text-align: center;
+
 }
 form label {
     display: -moz-deck;
     margin-bottom: 1px;
 }
+
+.formnav {
+    margin-left: 600px;
+
+}
+
 body{
     background-color: #7a9e7e;
     margin: 0;
@@ -288,3 +295,4 @@ nav a {
     height: 100vh;
     margin: 0;
 }
+

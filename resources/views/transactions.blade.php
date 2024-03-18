@@ -3,7 +3,9 @@
 @section("title", "transactions")
 
 @section("content")
-<div>
+
+<body>
+<div class="formnav">
     <form>
         <label for="fname">First name:</label>
         <input type="text" id="fname" name="fname"><br><br>
@@ -11,6 +13,7 @@
         <input type="text" id="lname" name="lname"><br><br>
         <input type="submit" value="Submit">
     </form>
-
 </div>
+</body>
+
 @endsection
