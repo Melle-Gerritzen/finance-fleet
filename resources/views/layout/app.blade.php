@@ -38,6 +38,4 @@
         <a href="/logout"><img class="naviconslogout" src="/images/iconlogout.png" alt="bank account icon"> Logout</a>
     </div>
 </div>
-@yield('content')
-</body>
-</html>
+
