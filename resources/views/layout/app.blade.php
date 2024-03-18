@@ -25,12 +25,12 @@
 
 <div></div>
     <a href="/dashboard"><? xml version = "1.0" ?>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/icondashboard.png" alt="bank account icon"> Dashboard</a>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconbankaccount.png" alt="bank account icon"> Bank Account</a>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/icontransactions.png" alt="bank account icon"> Transactions</a>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconcategory.png" alt="bank account icon"> Category's</a>
-    <a href="/dashboard/bank_account"><img class="navicons" src="/images/iconprofile.png" alt="bank account icon"> Profile</a>
-    <a href="/dashboard/bank_account"><img class="naviconslogout" src="/images/iconlogout.png" alt="bank account icon"> Logout</a>
+    <a href="/dashboard"><img class="navicons" src="/images/icondashboard.png" alt="bank account icon"> Dashboard</a>
+    <a href="/bankaccount"><img class="navicons" src="/images/iconbankaccount.png" alt="bank account icon"> Bank Account</a>
+    <a href="/transactions"><img class="navicons" src="/images/icontransactions.png" alt="bank account icon"> Transactions</a>
+    <a href="/savings"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
+    <a href="/category"><img class="navicons" src="/images/iconcategory.png" alt="bank account icon"> Category's</a>
+    <a href="/profile"><img class="navicons" src="/images/iconprofile.png" alt="bank account icon"> Profile</a>
+    <a href="/logout"><img class="naviconslogout" src="/images/iconlogout.png" alt="bank account icon"> Logout</a>
 </div>
 

@@ -37,3 +37,7 @@ Route::get('/savings', function () {
 Route::get('/transactions', function () {
     return view('/transactions');
 });
+
+Route::get('/category', function () {
+    return view('/category');
+});
