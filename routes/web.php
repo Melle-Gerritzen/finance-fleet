@@ -22,6 +22,10 @@ Route::get('/submit', function () {
     return view('/dashboard');
 });
 
+Route::get('/bankaccount', function () {
+    return view('/bankaccount');
+});
+
 Route::get('/profile', function () {
     return view('/profile');
 });
@@ -34,10 +38,6 @@ Route::get('/transactions', function () {
     return view('/transactions');
 });
 
-Route::get('/dashboard/bankaccount', function () {
-    return view('/bankaccount');
-})->name('bankaccount');
-
-Route::get('/dashboard/bankaccount', function () {
-    return view('/bankaccount');
-})->name('bankaccount');
+Route::get('/category', function () {
+    return view('/category');
+});
