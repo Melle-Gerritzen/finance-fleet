@@ -15,12 +15,7 @@
     <a href="/"><img id="dashlogo" src="/images/logo.png"> </a>
     </div>
 
-    <div class="dropdown">
-        <select class="select-box">
-            <option value="option1">Select Bank Account</option>
-            <option value="option2">New Bank Account</option>
-        </select>
-    </div>
+
 
 
 
