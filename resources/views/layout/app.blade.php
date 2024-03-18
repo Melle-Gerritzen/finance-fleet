@@ -9,10 +9,11 @@
     @vite(['resources/css/app.css'])
 </head>
 <body>
+@csrf
 
 <div class="sidenav">
     <div>
-        <a href="/"><img id="dashlogo" src="/images/logo.png"> </a>
+    <a href="/"><img id="dashlogo" src="/images/logo.png"> </a>
     </div>
 
     <div class="dropdown">

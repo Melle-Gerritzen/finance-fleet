@@ -225,22 +225,15 @@ nav a {
 
 }
 
-
 .nav_item {
     width: 200px;
 }
-
-
-
-
-
 
 .dropdown {
     display: flex;
     justify-content: center;
 }
 
-/* Style the select box */
 .select-box {
     padding: 10px;
     font-size: 16px;
@@ -252,12 +245,10 @@ nav a {
     width: 186px;
 }
 
-/* Style the dropdown arrow */
 .select-box::-ms-expand {
     display: none;
 }
 
-/* Hide the default arrow in IE10+ */
 .select-box {
     appearance: none;
     -webkit-appearance: none;
@@ -265,23 +256,30 @@ nav a {
     background-image: url('data:image/svg+xml;utf8,<svg fill="black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M7 10l5 5 5-5z"/></svg>'); /* Change arrow color */
     background-repeat: no-repeat;
     background-position: right 10px top 50%;
-    background-size: 20px 20px; /* Adjust arrow size */
+    background-size: 20px 20px;
 }
 
-/* Style the dropdown arrow on hover */
 .select-box:hover {
     cursor: pointer;
 }
 
-/* Style the options */
 .select-box option {
-    background-color: #fff; /* Change option background color */
-    color: #000; /* Change option text color */
+    background-color: #fff;
+    color: #000;
 }
 
 .custom-select:focus {
     outline: none;
-    border-color: blue; /* Change border color */
+    border-color: blue;
+}
+
+.titletext  {
+    justify-content: center;
+    margin: 0;
+    color: white;
+    margin-top: 30vh;
+    text-align: center;
+    margin-bottom: 10vh;
 }
 .savings{
     display: flex;
