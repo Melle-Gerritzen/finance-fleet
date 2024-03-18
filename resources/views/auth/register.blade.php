@@ -5,7 +5,11 @@
 @section("content")
 
     <div class="register">
-
+        @if(isset($errors))
+            @foreach ($errors->all() as $error)
+                <div>{{ $error }}</div>
+            @endforeach
+        @endif
         <form action="/register" method='post'>
             @csrf
             <h1>Register</h1>
