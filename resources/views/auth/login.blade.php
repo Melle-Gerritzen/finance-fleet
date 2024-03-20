@@ -4,7 +4,7 @@
 
 @section("content")
 
-    <div class="login">
+    <div class="login border">
         @if(isset($errors))
             @foreach ($errors->all() as $error)
                 <div>{{ $error }}</div>

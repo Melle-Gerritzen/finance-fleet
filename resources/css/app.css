@@ -312,4 +312,11 @@ nav a {
     margin: 0;
 }
 
+.category{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    margin: 0;
+}
 
