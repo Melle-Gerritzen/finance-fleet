@@ -22,8 +22,6 @@
     <div>
         <a href="/dashboard"><img class="navicons" src="/images/icondashboard.png" alt="bank account icon">
             Dashboard</a>
-        <a href="/bankaccount"><img class="navicons" src="/images/iconbankaccount.png" alt="bank account icon"> Bank
-            Account</a>
         <a href="/transactions"><img class="navicons" src="/images/icontransactions.png" alt="bank account icon">
             Transactions</a>
         <a href="/savings"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
