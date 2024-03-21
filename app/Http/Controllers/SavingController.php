@@ -35,7 +35,8 @@ class SavingController extends Controller
     public function store(StoreSavingRequest $request)
     {
         $saving = new saving();
-        $saving->name_id = $request->input('name');
+        $saving->name_id = $request->input('name_id');
+
     }
 
     /**
