@@ -27,9 +27,7 @@ Route::get('/profile', function () {
     return view('/profile');
 });
 
-Route::get('/savings', function () {
-    return view('/savings');
-});
+Route::resource('savings',\App\Http\Controllers\SavingController::class);
 
 Route::get('/transactions', function () {
     return view('/transactions');
