@@ -13,7 +13,9 @@ class CatagorieController extends Controller
      */
     public function index()
     {
-        //
+        return view('catagories/index')->with([
+           'catagories' => catagorie::all(),
+        ]);
     }
 
     /**
@@ -21,7 +23,9 @@ class CatagorieController extends Controller
      */
     public function create()
     {
-        //
+        return view('/catagories/create')->with([
+            'catagories' => catagorie::all(),
+        ]);
     }
 
     /**
@@ -29,7 +33,11 @@ class CatagorieController extends Controller
      */
     public function store(StoreCatagorieRequest $request)
     {
-        //
+        $catagorie = new catagorie();
+        $catagorie->name = $request->input('name');
+        $catagorie->user_id = $request->input('user_id');
+        $catagorie ->save();
+        return redirect('/catagories');
     }
 
     /**
@@ -37,7 +45,7 @@ class CatagorieController extends Controller
      */
     public function show(Catagorie $catagorie)
     {
-        //
+        dd($catagorie);
     }
 
     /**
@@ -45,7 +53,10 @@ class CatagorieController extends Controller
      */
     public function edit(Catagorie $catagorie)
     {
-        //
+        return view('catagories.edit')->with([
+            'catagories' => catagorie::all(),
+            'catagorie' => $catagorie
+        ]);
     }
 
     /**
@@ -53,7 +64,12 @@ class CatagorieController extends Controller
      */
     public function update(UpdateCatagorieRequest $request, Catagorie $catagorie)
     {
-        //
+
+            $catagorie->name = $request->input('name');
+            $catagorie->user_id = $request->input('user_id', 0);
+            $catagorie ->save();
+            return redirect('/catagorie');
+
     }
 
     /**
@@ -61,6 +77,8 @@ class CatagorieController extends Controller
      */
     public function destroy(Catagorie $catagorie)
     {
-        //
+        $catagorie->delete();
+
+        return redirect('/catagorie');
     }
 }

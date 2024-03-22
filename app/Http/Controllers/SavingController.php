@@ -35,7 +35,11 @@ class SavingController extends Controller
     public function store(StoreSavingRequest $request)
     {
         $saving = new saving();
-        $saving->name_id = $request->input('name');
+        $saving->name = $request->input('fname');
+        $saving->user_id = auth()->user()->id;
+        $saving->amount = $request->input('amount');
+        $saving ->save();
+        return redirect('/savings');
     }
 
     /**
@@ -43,7 +47,7 @@ class SavingController extends Controller
      */
     public function show(Saving $saving)
     {
-        //
+        dd($saving);
     }
 
     /**
@@ -51,7 +55,10 @@ class SavingController extends Controller
      */
     public function edit(Saving $saving)
     {
-        //
+        return view('savings.edit')->with([
+            'users' => Saving::all(),
+            'savings' => $saving
+        ]);
     }
 
     /**
@@ -59,7 +66,10 @@ class SavingController extends Controller
      */
     public function update(UpdateSavingRequest $request, Saving $saving)
     {
-        //
+        $saving->name = $request->input('name');
+        $saving->user_id = $request->input('user_id', 0);
+        $saving ->save();
+        return redirect('/savings');
     }
 
     /**
@@ -67,6 +77,8 @@ class SavingController extends Controller
      */
     public function destroy(Saving $saving)
     {
-        //
+        $saving->delete();
+
+        return redirect('/savings');
     }
 }
