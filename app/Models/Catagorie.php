@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 class Catagorie extends Model
 {
     use HasFactory;
-        public function Catagorie()
+        public function transactions()
 {
     return $this->hasMany(Transaction::class);
 }
