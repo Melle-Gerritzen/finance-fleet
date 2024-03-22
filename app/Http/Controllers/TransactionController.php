@@ -13,7 +13,9 @@ class TransactionController extends Controller
      */
     public function index()
     {
-        //
+            return view('projects/index')->with([
+                'projects' => Project::all(),
+            ]);
     }
 
     /**
@@ -21,7 +23,9 @@ class TransactionController extends Controller
      */
     public function create()
     {
-        //
+            return view('projects.create')->with([
+                'members' => Member::all(),
+            ]);
     }
 
     /**
@@ -29,6 +33,15 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
+        $project = new Project();
+        $project->member_id = $request->input('member_id');
+        $project->name = $request->input('title', 0);
+        $project->description =$request->input('description',0);
+        $project->active = $request->input('active', 0);
+        $project->save();
+        return redirect('/projects');
+        //
+
         //
     }
 
@@ -37,7 +50,7 @@ class TransactionController extends Controller
      */
     public function show(Transaction $transaction)
     {
-        //
+            dd($project);
     }
 
     /**
@@ -45,7 +58,10 @@ class TransactionController extends Controller
      */
     public function edit(Transaction $transaction)
     {
-        //
+            return view('projects.edit')->with([
+                'members' => Member::all(),
+                'project' => $project
+            ]);
     }
 
     /**
@@ -53,7 +69,12 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-        //
+            $project->member_id = $request->input('member_id');
+            $project->title = $request->input('title', 0);
+            $project->description =$request->input('description',0);
+            $project->active = $request->input('active', 0);
+
+            return redirect('/projects');
     }
 
     /**
@@ -61,6 +82,8 @@ class TransactionController extends Controller
      */
     public function destroy(Transaction $transaction)
     {
-        //
+        $project->delete();
+
+        return redirect('/projects');
     }
 }

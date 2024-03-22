@@ -41,3 +41,7 @@ Route::get('/transactions', function () {
 Route::get('/category', function () {
     return view('/category');
 });
+
+use App\Http\Controllers\TransactionController;
+
+Route::post('/transfer-funds', [TransactionController::class, 'transferFunds']);
