@@ -13,8 +13,8 @@ class TransactionController extends Controller
      */
     public function index()
     {
-            return view('projects/index')->with([
-                'projects' => Project::all(),
+            return view('transactions/index')->with([
+                'transactions' => Transaction::all(),
             ]);
     }
 
@@ -23,7 +23,7 @@ class TransactionController extends Controller
      */
     public function create()
     {
-            return view('projects.create')->with([
+            return view('transactions.create')->with([
                 'members' => Member::all(),
             ]);
     }
@@ -33,13 +33,13 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-        $project = new Project();
+        $project = new Transaction();
         $project->member_id = $request->input('member_id');
         $project->name = $request->input('title', 0);
         $project->description =$request->input('description',0);
         $project->active = $request->input('active', 0);
         $project->save();
-        return redirect('/projects');
+        return redirect('/transactions');
         //
 
         //
@@ -50,7 +50,7 @@ class TransactionController extends Controller
      */
     public function show(Transaction $transaction)
     {
-            dd($project);
+            dd($transaction);
     }
 
     /**
@@ -58,23 +58,22 @@ class TransactionController extends Controller
      */
     public function edit(Transaction $transaction)
     {
-            return view('projects.edit')->with([
+            return view('transactions.edit')->with([
                 'members' => Member::all(),
-                'project' => $project
+                'transaction' => $transaction
             ]);
     }
-
     /**
      * Update the specified resource in storage.
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-            $project->member_id = $request->input('member_id');
-            $project->title = $request->input('title', 0);
-            $project->description =$request->input('description',0);
-            $project->active = $request->input('active', 0);
+            $transaction->member_id = $request->input('member_id');
+            $transaction->title = $request->input('title', 0);
+            $transaction->description =$request->input('description',0);
+            $transaction->active = $request->input('active', 0);
 
-            return redirect('/projects');
+            return redirect('/transactions');
     }
 
     /**
@@ -82,8 +81,8 @@ class TransactionController extends Controller
      */
     public function destroy(Transaction $transaction)
     {
-        $project->delete();
+        $transaction->delete();
 
-        return redirect('/projects');
+        return redirect('/transactions');
     }
 }
