@@ -13,7 +13,9 @@ class CatagorieController extends Controller
      */
     public function index()
     {
-        //
+        return view('catagories/index')->with([
+           'catagories' => catagorie::all(),
+        ]);
     }
 
     /**
@@ -21,7 +23,9 @@ class CatagorieController extends Controller
      */
     public function create()
     {
-        //
+        return view('/catagories/create')->with([
+            'catagories' => catagorie::all(),
+        ]);
     }
 
     /**
@@ -29,7 +33,11 @@ class CatagorieController extends Controller
      */
     public function store(StoreCatagorieRequest $request)
     {
-        //
+        $catagorie = new catagorie();
+        $catagorie->name = $request->input('name');
+        $catagorie->user_id = $request->input('user_id');
+        $catagorie ->save();
+        return redirect('/catagories');
     }
 
     /**
