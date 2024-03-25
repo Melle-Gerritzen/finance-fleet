@@ -6,12 +6,16 @@
 
     <body>
     <div class="category border">
-        <form>
+        <form method="post" action="{{ route('$catagories.store') }}">
+            @csrf
             <h1>Category</h1>
             <label for="fname">First name:</label>
             <input type="text" id="fname" name="fname"><br><br>
             <input type="submit" value="Submit">
         </form>
+        @foreach($catagories as $catagorie)
+            {{ $catagorie->name }}
+        @endforeach
     </div>
     </body>
 

@@ -33,9 +33,7 @@ Route::get('/transactions', function () {
     return view('/transactions');
 });
 
-Route::get('/category', function () {
-    return view('/category');
-});
+Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 
 use App\Http\Controllers\TransactionController;
 

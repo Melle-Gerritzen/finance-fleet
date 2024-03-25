@@ -13,7 +13,7 @@ class CatagorieController extends Controller
      */
     public function index()
     {
-        return view('catagories/index')->with([
+        return view('catagories/index2')->with([
            'catagories' => catagorie::all(),
         ]);
     }
@@ -55,7 +55,7 @@ class CatagorieController extends Controller
     {
         return view('catagories.edit')->with([
             'catagories' => catagorie::all(),
-            'catagorie' => $catagorie
+            'catagories' => $catagorie
         ]);
     }
 
@@ -68,7 +68,7 @@ class CatagorieController extends Controller
             $catagorie->name = $request->input('name');
             $catagorie->user_id = $request->input('user_id', 0);
             $catagorie ->save();
-            return redirect('/catagorie');
+            return redirect('/catagories');
 
     }
 
@@ -79,6 +79,6 @@ class CatagorieController extends Controller
     {
         $catagorie->delete();
 
-        return redirect('/catagorie');
+        return redirect('/catagories');
     }
 }
