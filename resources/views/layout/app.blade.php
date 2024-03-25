@@ -22,7 +22,6 @@
             Transactions</a>
         <a href="/savings"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
         <a href="/catagories"><img class="navicons" src="/images/iconcategory.png" alt="bank account icon"> Category's</a>
-        <a href="/profile"><img class="navicons" src="/images/iconprofile.png" alt="bank account icon"> Profile</a>
         <div class="logout">
         <form action="/logout" method="POST">
             @csrf
