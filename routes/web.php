@@ -25,7 +25,7 @@ Route::get('/submit', function () {
 
 Route::resource('savings',\App\Http\Controllers\SavingController::class);
 
-Route::resource('transactions',\App\Http\Controllers\SavingController::class);
+Route::resource('transactions',\App\Http\Controllers\TransactionController::class);
 
 Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 

@@ -14,7 +14,7 @@
             <input type="submit" value="Submit">
         </form>
         @foreach($catagories as $catagorie)
-            {{ $catagorie->name }}
+            {{ $catagories->name }}
         @endforeach
     </div>
     </body>
