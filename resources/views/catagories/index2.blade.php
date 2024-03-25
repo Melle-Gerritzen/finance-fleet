@@ -6,7 +6,7 @@
 
     <body>
     <div class="category border">
-        <form method="post" action="{{ route('$catagories.store') }}">
+        <form method="post" action="{{ route('catagories.store') }}">
             @csrf
             <h1>Category</h1>
             <label for="fname">First name:</label>
