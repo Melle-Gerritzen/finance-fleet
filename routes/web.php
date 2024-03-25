@@ -23,15 +23,9 @@ Route::get('/submit', function () {
 });
 
 
-Route::get('/profile', function () {
-    return view('/profile');
-});
-
 Route::resource('savings',\App\Http\Controllers\SavingController::class);
 
-Route::get('/transactions', function () {
-    return view('/transactions');
-});
+Route::resource('transactions',\App\Http\Controllers\SavingController::class);
 
 Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 

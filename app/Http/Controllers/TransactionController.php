@@ -13,8 +13,8 @@ class TransactionController extends Controller
      */
     public function index()
     {
-            return view('projects/index')->with([
-                'projects' => Project::all(),
+            return view('transactions/index1')->with([
+                'transactions' => Transaction::all(),
             ]);
     }
 
@@ -23,8 +23,8 @@ class TransactionController extends Controller
      */
     public function create()
     {
-            return view('projects.create')->with([
-                'members' => Member::all(),
+            return view('transactions.create')->with([
+                'transaction' => Transaction::all(),
             ]);
     }
 
@@ -33,13 +33,14 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-        $project = new Project();
-        $project->member_id = $request->input('member_id');
-        $project->name = $request->input('title', 0);
-        $project->description =$request->input('description',0);
-        $project->active = $request->input('active', 0);
-        $project->save();
-        return redirect('/projects');
+        $transaction = new Transaction();
+        $transaction->amount = $request->input('amount');
+        $transaction->catagory_id = $request->input('catagory_id', 0);
+        $transaction->user_id = auth()->user()->id;
+        $transaction->description =$request->input('description',0);
+        $transaction->date = $request->input('date', 0);
+        $transaction->save();
+        return redirect('/transactions');
         //
 
         //
@@ -50,7 +51,7 @@ class TransactionController extends Controller
      */
     public function show(Transaction $transaction)
     {
-            dd($project);
+            dd($transaction);
     }
 
     /**
@@ -58,23 +59,22 @@ class TransactionController extends Controller
      */
     public function edit(Transaction $transaction)
     {
-            return view('projects.edit')->with([
-                'members' => Member::all(),
-                'project' => $project
+            return view('transactions.edit')->with([
+                'transactions' => Transaction::all(),
+                'transaction' => $transaction
             ]);
     }
-
     /**
      * Update the specified resource in storage.
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-            $project->member_id = $request->input('member_id');
-            $project->title = $request->input('title', 0);
-            $project->description =$request->input('description',0);
-            $project->active = $request->input('active', 0);
+            $transaction->amount = $request->input('amount');
+            $transaction->catagory_id = $request->input('catagory_id', 0);
+            $transaction->description =$request->input('description',0);
+            $transaction->date = $request->input('date', 0);
 
-            return redirect('/projects');
+            return redirect('/transactions');
     }
 
     /**
@@ -82,8 +82,8 @@ class TransactionController extends Controller
      */
     public function destroy(Transaction $transaction)
     {
-        $project->delete();
+        $transaction->delete();
 
-        return redirect('/projects');
+        return redirect('/transactions');
     }
 }
