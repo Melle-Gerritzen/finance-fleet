@@ -9,12 +9,12 @@
         <form method="post" action="{{ route('catagories.store') }}">
             @csrf
             <h1>Category</h1>
-            <label for="fname">First name:</label>
-            <input type="text" id="fname" name="fname"><br><br>
-            <input type="submit" value="Submit">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+            <input type="submit" value="create">
         </form>
         @foreach($catagories as $catagorie)
-            {{ $catagories->name }}
+            {{ $catagories->Name }}
         @endforeach
     </div>
     </body>
