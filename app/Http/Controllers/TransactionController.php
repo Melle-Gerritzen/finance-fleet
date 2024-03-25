@@ -13,7 +13,7 @@ class TransactionController extends Controller
      */
     public function index()
     {
-            return view('transactions/index')->with([
+            return view('transactions/index1')->with([
                 'transactions' => Transaction::all(),
             ]);
     }
@@ -24,7 +24,7 @@ class TransactionController extends Controller
     public function create()
     {
             return view('transactions.create')->with([
-                'members' => Member::all(),
+                'transaction' => Transaction::all(),
             ]);
     }
 
@@ -33,12 +33,13 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-        $project = new Transaction();
-        $project->member_id = $request->input('member_id');
-        $project->name = $request->input('title', 0);
-        $project->description =$request->input('description',0);
-        $project->active = $request->input('active', 0);
-        $project->save();
+        $transaction = new Transaction();
+        $transaction->amount = $request->input('amount');
+        $transaction->catagory_id = $request->input('catagory_id', 0);
+        $transaction->user_id = auth()->user()->id;
+        $transaction->description =$request->input('description',0);
+        $transaction->date = $request->input('date', 0);
+        $transaction->save();
         return redirect('/transactions');
         //
 
@@ -59,7 +60,7 @@ class TransactionController extends Controller
     public function edit(Transaction $transaction)
     {
             return view('transactions.edit')->with([
-                'members' => Member::all(),
+                'transactions' => Transaction::all(),
                 'transaction' => $transaction
             ]);
     }
@@ -68,10 +69,10 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-            $transaction->member_id = $request->input('member_id');
-            $transaction->title = $request->input('title', 0);
+            $transaction->amount = $request->input('amount');
+            $transaction->catagory_id = $request->input('catagory_id', 0);
             $transaction->description =$request->input('description',0);
-            $transaction->active = $request->input('active', 0);
+            $transaction->date = $request->input('date', 0);
 
             return redirect('/transactions');
     }
