@@ -37,7 +37,7 @@ class TransactionController extends Controller
         $transaction->amount = $request->input('amount');
         $transaction->catagory_id = $request->input('catagory_id', 0);
         $transaction->user_id = auth()->user()->id;
-        $transaction->description =$request->input('description',0);
+        $transaction->descriptions =$request->input('description',0);
         $transaction->date = $request->input('date', 0);
         $transaction->save();
         return redirect('/transactions');

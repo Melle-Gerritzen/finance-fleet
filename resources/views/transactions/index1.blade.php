@@ -14,12 +14,14 @@
         <input type="text" id="fname" name="amount"><br><br>
         <label for="fname">date</label>
         <input type="date" id="date" name="date">
-        <label for="fname">category</label>
-        <input type="text" id="fname" name="category"><br><br>
+        <label for="category_id">Category:</label>
+        <select id="category_id" name="category_id">Your categories
+            <option value="0" selected="">None</option>
+        </select>
         <input type="submit" value="create">
     </form>
     @foreach($transactions as $transaction)
-        {{ $transaction->description }}
+        {{ $transaction->descriptions }}
         {{ $transaction->amount }}
         {{ $transaction->date }}
         {{ $transaction->category }}
