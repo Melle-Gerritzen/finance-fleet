@@ -14,8 +14,8 @@
         <input type="text" id="fname" name="amount"><br><br>
         <label for="fname">date</label>
         <input type="date" id="date" name="date">
-        <label for="category_id">Category:</label>
-        <select id="category_id" name="category_id">Your categories
+        <label for="fname">Category:</label>
+        <select id="category" name="category_id">Your categories
             <option value="0" selected="">None</option>
         </select>
         <input type="submit" value="create">
