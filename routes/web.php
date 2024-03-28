@@ -10,6 +10,9 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     return redirect("/dashboard");
 });
 
+    Route::get('/banks', function () {
+        return view('/banks');
+    });
 
     Route::get('/dashboard', function () {
         return view('/dashboard');

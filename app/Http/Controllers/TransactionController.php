@@ -33,7 +33,6 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-
         $transaction = new Transaction();
         $transaction->amount = $request->input('amount');
         $transaction->catagory_id = $request->input('catagory_id', 0);
