@@ -18,7 +18,7 @@
         <select id="category" name="category_id">Your categories
             <option value="0" selected="">None</option>
             @foreach()
-                <option value="0" selected="">None</option>
+                <option value="0" selected="">None</option>)
             @endforeach
         </select>
         <input type="submit" value="create">
