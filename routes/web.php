@@ -3,7 +3,7 @@ Route::get('/about', function () {
     return view('/about');
 });
 
-Route::resource('customer',\App\Http\Controllers\CustomerController::class);
+Route::resource('customers',\App\Http\Controllers\CustomerController::class);
 
 use Illuminate\Support\Facades\Route;
 Route::middleware('auth')->group(function (){Route::get('/home', function() {

@@ -10,7 +10,7 @@
     <input type="text" id="fname" name="fname"><br><br>
         <label for="amount">Amount:</label>
         <input type="text" id="amount" name="amount"><br><br>
-        <button>Create</button>
+
     </form>
 
     @foreach($savings as $saving)

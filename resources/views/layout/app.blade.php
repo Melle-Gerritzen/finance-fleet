@@ -22,7 +22,7 @@
             Transactions</a>
         <a href="/savings"><img class="navicons" src="/images/iconsavings.png" alt="bank account icon"> Savings</a>
         <a href="/catagories"><img class="navicons" src="/images/iconcategory.png" alt="bank account icon"> Category's</a>
-        <a href="/customer"> Customer's</a>
+        <a href="/customers"> Customer's</a>
         <div class="logout">
         <form action="/logout" method="POST">
             @csrf
