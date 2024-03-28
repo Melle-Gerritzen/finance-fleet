@@ -5,9 +5,6 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     return redirect("/dashboard");
 });
 
-    Route::get('/about', function () {
-        return view('/about');
-    });
 
     Route::get('/dashboard', function () {
         return view('/dashboard');
@@ -33,3 +30,6 @@ Route::get('/', function () {
     return view('home');
 });
 
+Route::get('/about', function () {
+    return view('/about');
+});
