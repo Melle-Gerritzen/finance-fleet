@@ -6,7 +6,7 @@
 
 <body>
     <div class="formnav">
-        <form method="post">
+        <form method="post" action=
         @csrf
         <h1>Customer</h1>
         <label for="name">Name:</label>

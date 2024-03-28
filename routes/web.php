@@ -3,7 +3,7 @@ Route::get('/about', function () {
     return view('/about');
 });
 
-Route::resource('customers',\App\Http\Controllers\CustomerController::class);
+
 
 use Illuminate\Support\Facades\Route;
 Route::middleware('auth')->group(function (){Route::get('/home', function() {
@@ -28,6 +28,8 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     Route::resource('transactions',\App\Http\Controllers\TransactionController::class);
 
     Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
+
+    Route::resource('customers',\App\Http\Controllers\CustomerController::class);
 
 
 
