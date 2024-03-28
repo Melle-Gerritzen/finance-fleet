@@ -9,7 +9,7 @@
     <form method="post" action="{{ route('transactions.store') }}">
         @csrf
         <label for="fname">description</label>
-        <input type="text" id="fname" name="fname"><br><br>
+        <input type="text" id="fname" name="description"><br><br>
         <label for="fname">amount</label>
         <input type="text" id="fname" name="amount"><br><br>
         <label for="fname">date</label>
@@ -17,6 +17,9 @@
         <label for="fname">Category:</label>
         <select id="category" name="category_id">Your categories
             <option value="0" selected="">None</option>
+            @foreach()
+                <option value="0" selected="">None</option>
+            @endforeach
         </select>
         <input type="submit" value="create">
     </form>
