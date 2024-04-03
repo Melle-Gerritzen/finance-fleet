@@ -342,3 +342,11 @@ nav a {
     height: 50vh;
     margin: 0;
 }
+
+.customer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    margin: 0;
+}

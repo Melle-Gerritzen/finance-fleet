@@ -11,6 +11,7 @@
         <h1>Customer</h1>
         <label for="name">Name:</label>
          <input type="text" id="name" name="name"><br><br>
+
         <input type="submit" value="create">
         </form>
     </div>
