@@ -5,7 +5,7 @@
 @section("content")
 
 <body>
-    <div class="formnav">
+    <div class="customer border">
         <form method="post" action=
         @csrf
         <h1>Customer</h1>

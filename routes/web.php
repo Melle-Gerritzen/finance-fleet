@@ -22,6 +22,10 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
         return view('/dashboard');
     });
 
+    Route::get('/customers', function () {
+        return view('/customer.index3');
+    });
+
 
     Route::resource('savings',\App\Http\Controllers\SavingController::class);
 
@@ -29,7 +33,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
 
     Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 
-    Route::resource('customers',\App\Http\Controllers\CustomerController::class);
+
 
 
 
