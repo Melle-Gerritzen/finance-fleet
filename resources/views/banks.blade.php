@@ -15,8 +15,6 @@
             <input type="adress" id="adress" name="adress"><br><br>
             <label for="phonenum">Telephone number:</label>
             <input type="phonenum" id="phonenum" name="phonenum"><br><br>
-            <label for="headoffice">Head office:</label>
-            <input type="headoffice" id="headoffice" name="headoffice"><br><br>
             <input type="submit" value="save">
         </form>
     </div>
