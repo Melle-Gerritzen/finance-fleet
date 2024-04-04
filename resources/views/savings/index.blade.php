@@ -9,7 +9,7 @@
     <label for="fname">First name:</label>
     <input type="text" id="fname" name="fname"><br><br>
         <label for="amount">Amount:</label>
-        <input type="text" id="amount" name="amount"><br><br>
+        <input type="number" id="amount" name="amount"><br><br>
 
     </form>
 
