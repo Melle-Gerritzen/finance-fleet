@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Catagorie;
 use App\Models\Transaction;
 use App\Http\Requests\StoreTransactionRequest;
 use App\Http\Requests\UpdateTransactionRequest;
@@ -15,6 +16,7 @@ class TransactionController extends Controller
     {
             return view('transactions/index1')->with([
                 'transactions' => Transaction::all(),
+                'catagories' => Catagorie::all(),
             ]);
     }
 
