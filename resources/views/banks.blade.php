@@ -5,7 +5,7 @@
 @section("content")
 
     <body>
-    <div class="banksborder">
+        <div class="banksborder">
         <form method="post" action=
             @csrf
             <h1>Banks</h1>
