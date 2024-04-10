@@ -15,9 +15,10 @@
         </form>
         @foreach($catagories as $catagorie)
             {{ $catagorie->name }}
+
+        <a href="{{route("catagories.edit",$catagorie)}}">edit</a>
+        <a >delete</a>
         @endforeach
-        <button type="button">edit</button>
-        <button type="button">delete</button>
     </div>
 
 
