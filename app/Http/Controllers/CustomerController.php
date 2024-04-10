@@ -13,7 +13,10 @@ class CustomerController extends Controller
      */
     public function index()
     {
-        //
+        return view('customers/index3')->with([
+            'customers' => Custuomer::all(),
+
+        ]);
     }
 
     /**
@@ -53,7 +56,7 @@ class CustomerController extends Controller
      */
     public function update(UpdateCustomerRequest $request, Customer $customer)
     {
-        //
+
     }
 
     /**
