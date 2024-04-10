@@ -36,7 +36,7 @@ class CatagorieController extends Controller
         $catagorie = new catagorie();
         $catagorie->name = $request->input('name');
         $catagorie->user_id = auth()->user()->id;
-        $catagorie ->save();
+        $catagorie->save();
         return redirect('/catagories');
     }
 
