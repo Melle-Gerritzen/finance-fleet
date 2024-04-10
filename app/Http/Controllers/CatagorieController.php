@@ -55,7 +55,7 @@ class CatagorieController extends Controller
     {
         return view('catagories.edit')->with([
             'catagories' => catagorie::all(),
-            'catagories' => $catagorie
+            'catagorie' => $catagorie
         ]);
     }
 
@@ -79,6 +79,6 @@ class CatagorieController extends Controller
     {
         $catagorie->delete();
 
-        return redirect('/catagories');
+        return redirect('/index2');
     }
 }

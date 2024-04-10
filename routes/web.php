@@ -34,6 +34,10 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 
 
+    Route::get('/edit', function () {
+        return view('/edit');
+    });
+
 
 
 
