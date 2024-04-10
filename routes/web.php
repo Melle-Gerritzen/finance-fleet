@@ -14,9 +14,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
         return view('/banks');
     });
 
-    Route::get('/dashboard', function () {
-        return view('/dashboard');
-    });
+    Route::get('/dashboard', [\App\Http\Controllers\Dashboard::class, 'index']);
 
     Route::get('/submit', function () {
         return view('/dashboard');

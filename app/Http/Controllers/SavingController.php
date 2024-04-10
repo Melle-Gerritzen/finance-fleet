@@ -38,7 +38,7 @@ class SavingController extends Controller
         $saving->name = $request->input('fname');
         $saving->user_id = auth()->user()->id;
         $saving->amount = $request->input('amount');
-        $saving ->save();
+        $saving->save();
         return redirect('/savings');
     }
 
