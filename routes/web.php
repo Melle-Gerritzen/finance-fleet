@@ -10,9 +10,6 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     return redirect("/dashboard");
 });
 
-    Route::get('/banks', function () {
-        return view('/banks');
-    });
 
     Route::get('/dashboard', function () {
         return view('/dashboard');
@@ -28,6 +25,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
 
 
     Route::resource('savings',\App\Http\Controllers\SavingController::class);
+    Route::resource('banks',\App\Http\Controllers\BankController::class);
 
     Route::resource('transactions',\App\Http\Controllers\TransactionController::class);
 

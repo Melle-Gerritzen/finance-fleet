@@ -6,7 +6,7 @@
 
     <body>
         <div class="banksborder">
-        <form method="post" action=
+        <form method="post" action="{{route('banks.store')}}">
             @csrf
             <h1>Banks</h1>
             <label for="title">Title:</label>
