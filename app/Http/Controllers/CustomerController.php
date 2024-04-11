@@ -33,13 +33,12 @@ class CustomerController extends Controller
     public function store(StoreCustomerRequest $request)
     {
         $customer = new customer();
-        $customer->amount = $request->input('amount');
-        $customer->catagory_id = $request->input('catagory_id', 0);
+        $customer->name = $request->input('name');
+        $customer->email = $request->input('email', 0);
         $customer->user_id = auth()->user()->id;
-        $customer->descriptions =$request->input('description',0);
-        $customer->date = $request->input('date', 0);
+        $customer->phone =$request->input('phone',0);
         $customer->save();
-        return redirect('/transactions');
+        return redirect('/customers');
     }
 
     /**
@@ -47,7 +46,7 @@ class CustomerController extends Controller
      */
     public function show(Customer $customer)
     {
-        //
+        dd($customer);
     }
 
     /**
@@ -55,7 +54,10 @@ class CustomerController extends Controller
      */
     public function edit(Customer $customer)
     {
-        //
+        return view('customers.edit')->with([
+            'customers' => customer::all(),
+            'customers' => $customer
+        ]);
     }
 
     /**
@@ -63,7 +65,11 @@ class CustomerController extends Controller
      */
     public function update(UpdateCustomerRequest $request, Customer $customer)
     {
+        $customer->name = $request->input('name');
+        $customer->email =$request->input('email',0);
+        $customer->phone = $request->input('phone', 0);
 
+        return redirect('/customers');
     }
 
     /**
@@ -71,6 +77,6 @@ class CustomerController extends Controller
      */
     public function destroy(Customer $customer)
     {
-        //
+
     }
 }
