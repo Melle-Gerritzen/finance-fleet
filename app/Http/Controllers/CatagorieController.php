@@ -36,7 +36,7 @@ class CatagorieController extends Controller
         $catagorie = new catagorie();
         $catagorie->name = $request->input('name');
         $catagorie->user_id = auth()->user()->id;
-        $catagorie ->save();
+        $catagorie->save();
         return redirect('/catagories');
     }
 
@@ -51,23 +51,21 @@ class CatagorieController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Catagorie $catagorie)
+    public function edit(Catagorie $catagory)
     {
         return view('catagories.edit')->with([
             'catagories' => catagorie::all(),
-            'catagories' => $catagorie
+            'catagory' => $catagory
         ]);
     }
 
     /**
      * Update the specified resource in storage.
      */
-    public function update(UpdateCatagorieRequest $request, Catagorie $catagorie)
+    public function update(UpdateCatagorieRequest $request, Catagorie $catagory)
     {
-
-            $catagorie->name = $request->input('name');
-            $catagorie->user_id = $request->input('user_id', 0);
-            $catagorie ->save();
+            $catagory->name = $request->input('name');
+            $catagory ->save();
             return redirect('/catagories');
 
     }
@@ -79,6 +77,6 @@ class CatagorieController extends Controller
     {
         $catagorie->delete();
 
-        return redirect('/catagories');
+        return redirect('/index2');
     }
 }

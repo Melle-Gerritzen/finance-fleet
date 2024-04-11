@@ -11,9 +11,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
 });
 
 
-    Route::get('/dashboard', function () {
-        return view('/dashboard');
-    });
+    Route::get('/dashboard', [\App\Http\Controllers\Dashboard::class, 'index']);
 
     Route::get('/submit', function () {
         return view('/dashboard');
@@ -31,6 +29,10 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
 
     Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 
+
+    Route::get('/edit', function () {
+        return view('/edit');
+    });
 
 
 

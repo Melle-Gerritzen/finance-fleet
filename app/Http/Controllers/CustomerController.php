@@ -13,7 +13,10 @@ class CustomerController extends Controller
      */
     public function index()
     {
-        //
+        return view('customers/index3')->with([
+            'customers' => Customer::all(),
+
+        ]);
     }
 
     /**
@@ -21,7 +24,7 @@ class CustomerController extends Controller
      */
     public function create()
     {
-        //
+
     }
 
     /**
@@ -29,7 +32,14 @@ class CustomerController extends Controller
      */
     public function store(StoreCustomerRequest $request)
     {
-        //
+        $customer = new customer();
+        $customer->amount = $request->input('amount');
+        $customer->catagory_id = $request->input('catagory_id', 0);
+        $customer->user_id = auth()->user()->id;
+        $customer->descriptions =$request->input('description',0);
+        $customer->date = $request->input('date', 0);
+        $customer->save();
+        return redirect('/transactions');
     }
 
     /**
@@ -53,7 +63,7 @@ class CustomerController extends Controller
      */
     public function update(UpdateCustomerRequest $request, Customer $customer)
     {
-        //
+
     }
 
     /**

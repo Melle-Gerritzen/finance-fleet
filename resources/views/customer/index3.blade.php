@@ -14,7 +14,7 @@
         <label for="email">Email:</label>
             <input type="email" id="email" name="email"><br><br>
         <label for="phone">Phone:</label>
-            <input type="number" id="phone" name="phone"><br><br>
+            <input type="text" id="phone" name="phone"><br><br>
         <input type="submit" value="create">
         </form>
     </div>

@@ -4,7 +4,7 @@
 
 @section("content")
 
-    <body>
+
     <div class="category border">
         <form method="post" action="{{ route('catagories.store') }}">
             @csrf
@@ -15,8 +15,11 @@
         </form>
         @foreach($catagories as $catagorie)
             {{ $catagorie->name }}
+
+        <a href="{{route("catagories.edit",$catagorie)}}">edit</a>
+        <a >delete</a>
         @endforeach
     </div>
-    </body>
+
 
 @endsection
