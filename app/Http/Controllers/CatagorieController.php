@@ -73,9 +73,9 @@ class CatagorieController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Catagorie $catagorie)
+    public function destroy(Catagorie $catagory)
     {
-        $catagorie->delete();
+        $catagory->delete();
 
         return redirect('/index2');
     }

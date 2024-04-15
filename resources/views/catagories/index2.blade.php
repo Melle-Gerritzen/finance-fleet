@@ -13,11 +13,12 @@
             <input type="text" id="name" name="name"><br><br>
             <input type="submit" value="create">
         </form>
-        @foreach($catagories as $catagorie)
-            {{ $catagorie->name }}
+        @foreach($catagories as $catagory)
+            {{ $catagory->name }}
 
-        <a href="{{route("catagories.edit",$catagorie)}}">edit</a>
+        <a href="{{route("catagories.edit",$catagory)}}">edit</a>
         <a >delete</a>
+
         @endforeach
     </div>
 
