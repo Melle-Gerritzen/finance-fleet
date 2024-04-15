@@ -21,9 +21,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
 
     Route::resource('savings',\App\Http\Controllers\SavingController::class);
     Route::resource('banks',\App\Http\Controllers\BankController::class);
-
     Route::resource('transactions',\App\Http\Controllers\TransactionController::class);
-
     Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
 
 
@@ -31,15 +29,14 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
         return view('/edit');
     });
 
-
-
-
     Route::post('/transfer-funds',[ \App\Http\Controllers\TransactionController::class, 'transferFunds']);
 });
 
 Route::get('/', function () {
     return view('home');
 });
+
+
 
 
 
