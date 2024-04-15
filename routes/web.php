@@ -17,10 +17,7 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
         return view('/dashboard');
     });
 
-    Route::get('/customers', function () {
-        return view('/customer.index3');
-    });
-
+    Route::resource('customers',\App\Http\Controllers\CustomerController::class);
 
     Route::resource('savings',\App\Http\Controllers\SavingController::class);
     Route::resource('banks',\App\Http\Controllers\BankController::class);
