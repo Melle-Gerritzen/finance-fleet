@@ -56,7 +56,7 @@ class CustomerController extends Controller
     {
         return view('customers.edit')->with([
             'customers' => customer::all(),
-            'customers' => $customer
+            'customer' => $customer
         ]);
     }
 
@@ -77,6 +77,8 @@ class CustomerController extends Controller
      */
     public function destroy(Customer $customer)
     {
+        $customer->delete();
 
+        return redirect('/index3');
     }
 }
