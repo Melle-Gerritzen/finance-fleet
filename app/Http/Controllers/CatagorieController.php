@@ -77,6 +77,6 @@ class CatagorieController extends Controller
     {
         $catagory->delete();
 
-        return redirect('/index2');
+        return redirect('/catagories');
     }
 }

@@ -17,7 +17,11 @@
             {{ $catagory->name }}
 
         <a href="{{route("catagories.edit",$catagory)}}">edit</a>
-        <a >delete</a>
+
+            <form action="{{route('catagories.destroy',$catagory)}}" method="post">
+                @csrf
+                @method("delete")
+                <input type="submit" value="Verwijderen">
 
         @endforeach
     </div>
