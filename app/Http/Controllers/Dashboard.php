@@ -11,11 +11,18 @@ class Dashboard extends Controller
 {
     public function index(Request $request)
     {
+        $transaction=Transaction::all();
 
-        return view('dashboard')->with([
+        if ($request->get('year') !=null){
+            $transaction = Transaction::whereYear('date', '=',$request->get('year'))->get();
+        }
+        if ($request->get('catagory') !=null) {
+            $transaction = Transaction::where('catagory_id', '=', $request->get('catagory'))->get();
+        }
+            return view('dashboard')->with([
             'catagories' => Catagorie::all(),
-            'transactions' => Transaction::whereYear('date', '=',$request->get('year'))->get()
+            'transactions' =>$transaction,
+
         ]);
- 
     }
 }
