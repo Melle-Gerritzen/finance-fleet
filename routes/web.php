@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Route;
 Route::middleware('auth')->group(function (){Route::get('/home', function() {
     return redirect("/dashboard");
 });
-    Route::get('/dashboard', [\App\Http\Controllers\Dashboard::class, 'index']);
+    Route::get('/dashboard', [\App\Http\Controllers\Dashboard::class, 'index'])->name('dashboard');
     Route::get('/submit', function () {
         return view('/dashboard');
     });
