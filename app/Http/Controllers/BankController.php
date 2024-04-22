@@ -13,7 +13,10 @@ class BankController extends Controller
      */
     public function index()
     {
-        //
+        return view('banks/create')->with([
+            'banks' => Bank::all(),
+
+        ]);
     }
 
     /**
