@@ -18,7 +18,7 @@
         <select id="category" name="category_id">Your categories
             <option value="0" selected="">None</option>
             @foreach($catagories as $catagory)
-                <option value="0" selected="">{{$catagory->name}}</option>)
+                <option value="{{$catagory->id}}" selected="">{{$catagory->name}}</option>)
             @endforeach
         </select>
         <input type="submit" value="create">
