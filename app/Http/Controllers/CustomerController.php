@@ -79,6 +79,6 @@ class CustomerController extends Controller
     {
         $customer->delete();
 
-        return redirect('/index3');
+        return redirect('/customers');
     }
 }
