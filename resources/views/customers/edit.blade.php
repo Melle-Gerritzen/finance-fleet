@@ -19,7 +19,7 @@
     <input type="email" value="{{$customer->email}}" id="email" name="email"><br><br>
     <label for="phone">Phone:</label>
     <input type="number" value="{{$customer->phone}}" id="phone" name="phone"><br><br>
-    <input type="submit" value="create">
+    <input type="submit" value="submit">
 </form>
 {{--<div class="login">--}}
 {{--<label for="name">New Name:</label>--}}

@@ -29,7 +29,7 @@
         <form action="{{route('customers.destroy',$customer)}}" method="post">
                 @csrf
                 @method("delete")
-                <input type="submit" value="Verwijderen">
+                <input type="submit" value="delete">
 
 
         @endforeach
