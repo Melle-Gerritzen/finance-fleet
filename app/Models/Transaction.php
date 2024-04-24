@@ -10,6 +10,6 @@ class Transaction extends Model
     use HasFactory;
     public function catagorie()
     {
-        return $this->belongsTo(Catagorie::class);
+        return $this->belongsTo(Categorie::class);
     }
 }

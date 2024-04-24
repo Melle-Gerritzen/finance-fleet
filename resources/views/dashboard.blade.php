@@ -4,26 +4,43 @@
 
 @section("content")
 
+    <script>
+        function categoriesFilter(currentValue) {
+            let elements = document.querySelectorAll(".categories")
+            currentValue = parseInt(currentValue)
+
+
+            elements.forEach((elm) => {
+                elm.value === currentValue ? elm.style.display = "block" : elm.style.display = "none"
+            })
+
+        }
+    </script>
+
     <div class="category border">
         <form action="{{ route('dashboard') }}">
-        <label for="fname">date</label>
-        <input type="date" id="date" name="date">
-        <label for="fname">Category:</label>
-        <select id="category" name="category_id">Your categories
-            <option value="0" selected="">None</option>
+            <label for="fname">date</label>
+            <input type="date" id="date" name="date">
+            <label for="fname">Category:</label>
+            <select onchange="categoriesFilter(this.value)" id="category" name="category_id">Your categories
+                <option value="0" selected="">None</option>
 
-        @foreach($catagories as $catagory)
-            <option value="{{ $catagory->id }}" selected="">{{$catagory->name}}</option>)
-        @endforeach
-    </select>
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}" selected="">{{$category->name}}</option>)
+                @endforeach
+            </select>
 
 
-        <input type="submit" value="create">
-        @foreach($transactions as $transaction)
-            {{ $transaction->date }}
-        @endforeach
+            <input type="submit" value="show">
+
+            @foreach($transactions as $transaction)
+                <lu>
+                    <li value="{{$transaction->catagory_id}}" class="categories">
+                        {{ $transaction->date }} {{$transaction->descriptions}}
+                    </li>
+                </lu>
+            @endforeach
         </form>
     </div>
-
 
 @endsection

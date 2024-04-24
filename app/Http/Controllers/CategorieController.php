@@ -2,11 +2,11 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Catagorie;
+use App\Models\Categorie;
 use App\Http\Requests\StoreCatagorieRequest;
 use App\Http\Requests\UpdateCatagorieRequest;
 
-class CatagorieController extends Controller
+class CategorieController extends Controller
 {
     /**
      * Display a listing of the resource.
@@ -14,7 +14,7 @@ class CatagorieController extends Controller
     public function index()
     {
         return view('catagories/index2')->with([
-           'catagories' => Catagorie::all(),
+           'catagories' => Categorie::all(),
         ]);
     }
 
@@ -24,7 +24,7 @@ class CatagorieController extends Controller
     public function create()
     {
         return view('catagories.create')->with([
-            'catagories' => Catagorie::all(),
+            'catagories' => Categorie::all(),
         ]);
     }
 
@@ -33,7 +33,7 @@ class CatagorieController extends Controller
      */
     public function store(StoreCatagorieRequest $request)
     {
-        $catagorie = new catagorie();
+        $catagorie = new Categorie();
         $catagorie->name = $request->input('name');
         $catagorie->user_id = auth()->user()->id;
         $catagorie->save();
@@ -43,7 +43,7 @@ class CatagorieController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Catagorie $catagorie)
+    public function show(Categorie $catagorie)
     {
         dd($catagorie);
     }
@@ -51,10 +51,10 @@ class CatagorieController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Catagorie $catagory)
+    public function edit(Categorie $catagory)
     {
         return view('catagories.edit')->with([
-            'catagories' => catagorie::all(),
+            'catagories' => Categorie::all(),
             'catagory' => $catagory
         ]);
     }
@@ -62,7 +62,7 @@ class CatagorieController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(UpdateCatagorieRequest $request, Catagorie $catagory)
+    public function update(UpdateCatagorieRequest $request, Categorie $catagory)
     {
             $catagory->name = $request->input('name');
             $catagory ->save();
@@ -73,7 +73,7 @@ class CatagorieController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Catagorie $catagory)
+    public function destroy(Categorie $catagory)
     {
         $catagory->delete();
 

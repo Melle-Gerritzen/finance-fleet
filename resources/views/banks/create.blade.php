@@ -18,17 +18,16 @@
                  <input type="submit" value="save">
         </form>
 
-            @foreach($bank as $bank)
+            @foreach($banks as $bank)
                 {{$bank->title}}
                 {{$bank->adress}}
                 {{$bank->phonenum}}
 
-                <a href="{{route("customers.edit",$bank)}}">edit</a> <a >delete</a>
-                <form action="{{route('customers.destroy',$bank)}}" method="post">
+                <a href="{{route("banks.edit",$bank)}}">edit</a> <a >delete</a>
+                <form action="{{route('banks.destroy',$bank)}}" method="post">
                     @csrf @method("delete")
                     <input type="submit" value="Verwijderen">
-
+            @endforeach
     </div>
     </body>
-
 @endsection

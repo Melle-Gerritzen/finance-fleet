@@ -17,10 +17,10 @@ Route::middleware('auth')->group(function (){Route::get('/home', function() {
     });
     Route::resource('savings',\App\Http\Controllers\SavingController::class);
 
-    Route::resource('banks/create',\App\Http\Controllers\BankController::class);
+    Route::resource('banks',\App\Http\Controllers\BankController::class);
 
     Route::resource('transactions',\App\Http\Controllers\TransactionController::class);
-    Route::resource('catagories',\App\Http\Controllers\CatagorieController::class);
+    Route::resource('catagories',\App\Http\Controllers\CategorieController::class);
     Route::get('/edit', function () {
         return view('/edit');
     });
