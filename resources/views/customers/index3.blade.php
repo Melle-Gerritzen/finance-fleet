@@ -24,7 +24,6 @@
         {{$customer->phone }}
 
         <a href="{{route("customers.edit",$customer)}}">edit</a>
-        <a >delete</a>
 
         <form action="{{route('customers.destroy',$customer)}}" method="post">
                 @csrf
