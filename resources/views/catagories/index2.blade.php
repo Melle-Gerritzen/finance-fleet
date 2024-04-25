@@ -22,7 +22,7 @@
                 @csrf
                 @method("delete")
                 <input type="submit" value="Verwijderen">
-
+            </form>
         @endforeach
     </div>
 
